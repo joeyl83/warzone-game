@@ -1,0 +1,8 @@
+tournament -M canada.map -P Human,Aggressive -G 1 -D 10
+tournament -M canada.map -P Aggressive -G 1 -D 10
+tournament -M canada.map -P Aggressive,Cheater -G 6 -D 10
+tournament -M canada.map -P Aggressive,Cheater -G 1 -D 99
+tournament -M nothere.map -P Aggressive,Cheater -G 1 -D 10
+tournament -M canada.map -P Aggressive,Cheater
+tournament -M canada.map,part3_demo.map -P Aggressive,Benevolent,Neutral,Cheater -G 3 -D 20
+tournament -M part3_demo.map -P Aggressive,Neutral -G 2 -D 10

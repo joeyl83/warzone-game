@@ -1,0 +1,20 @@
+gibberish
+loadmap notAmap
+validatemap
+loadmap canada.map
+gibberish
+validatemap
+gibberish
+addplayer a
+gamestart
+addplayer b
+addplayer c
+addplayer c
+addplayer d
+addplayer e
+addplayer f
+addplayer f
+gibberish
+gamestart
+gibberish
+quit

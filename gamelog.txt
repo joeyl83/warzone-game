@@ -1,0 +1,35 @@
+Command saved: tournament -M canada.map -P Human,Aggressive -G 1 -D 10
+Command: tournament -M canada.map -P Human,Aggressive -G 1 -D 10 | Effect: Error: tournament command rejected. -P cannot contain Human: a tournament runs without any user interaction. Usage: tournament -M <map1,map2,...> -P <strategy1,strategy2,...> -G <1-5> -D <10-50>
+Command saved: tournament -M canada.map -P Aggressive -G 1 -D 10
+Command: tournament -M canada.map -P Aggressive -G 1 -D 10 | Effect: Error: tournament command rejected. -P needs between 2 and 4 strategies, but 1 were given. Usage: tournament -M <map1,map2,...> -P <strategy1,strategy2,...> -G <1-5> -D <10-50>
+Command saved: tournament -M canada.map -P Aggressive,Cheater -G 6 -D 10
+Command: tournament -M canada.map -P Aggressive,Cheater -G 6 -D 10 | Effect: Error: tournament command rejected. -G must be between 1 and 5, but 6 was given. Usage: tournament -M <map1,map2,...> -P <strategy1,strategy2,...> -G <1-5> -D <10-50>
+Command saved: tournament -M canada.map -P Aggressive,Cheater -G 1 -D 99
+Command: tournament -M canada.map -P Aggressive,Cheater -G 1 -D 99 | Effect: Error: tournament command rejected. -D must be between 10 and 50, but 99 was given. Usage: tournament -M <map1,map2,...> -P <strategy1,strategy2,...> -G <1-5> -D <10-50>
+Command saved: tournament -M nothere.map -P Aggressive,Cheater -G 1 -D 10
+Command: tournament -M nothere.map -P Aggressive,Cheater -G 1 -D 10 | Effect: Error: tournament command rejected. -M map file 'nothere.map' could not be opened. Usage: tournament -M <map1,map2,...> -P <strategy1,strategy2,...> -G <1-5> -D <10-50>
+Command saved: tournament -M canada.map -P Aggressive,Cheater
+Command: tournament -M canada.map -P Aggressive,Cheater | Effect: Error: tournament command rejected. -G <numberofgames> is missing. Usage: tournament -M <map1,map2,...> -P <strategy1,strategy2,...> -G <1-5> -D <10-50>
+Command saved: tournament -M canada.map,part3_demo.map -P Aggressive,Benevolent,Neutral,Cheater -G 3 -D 20
+Tournament mode:
+M: canada.map, part3_demo.map
+P: Aggressive, Benevolent, Neutral, Cheater
+G: 3
+D: 20
+Results:
+              Game 1        Game 2        Game 3        
+Map 1         Cheater       Cheater       Cheater       
+Map 2         Cheater       Cheater       Cheater       
+
+Command: tournament -M canada.map,part3_demo.map -P Aggressive,Benevolent,Neutral,Cheater -G 3 -D 20 | Effect: Tournament played; results written to the log; game state: start
+Command saved: tournament -M part3_demo.map -P Aggressive,Neutral -G 2 -D 10
+Tournament mode:
+M: part3_demo.map
+P: Aggressive, Neutral
+G: 2
+D: 10
+Results:
+              Game 1        Game 2        
+Map 1         Draw          Draw          
+
+Command: tournament -M part3_demo.map -P Aggressive,Neutral -G 2 -D 10 | Effect: Tournament played; results written to the log; game state: start

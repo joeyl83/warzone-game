@@ -1,0 +1,22 @@
+addplayer Elsana
+loadmap
+loadmap canada.map
+loadmap europe.map
+gamestart
+validatemap
+addplayer Alice
+addplayer Bob
+loadmap usa.map
+fakecommand
+
+gamestart
+replay
+win
+replay
+quit
+loadmap canada.map
+validatemap
+addplayer Carl
+gamestart
+win
+quit

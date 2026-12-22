@@ -1,0 +1,5 @@
+tournament -M maps/valid.map -P Aggressive,Cheater -G 2 -D 20
+tournament -M maps/valid.map -P Aggressive,Human -G 1 -D 10
+tournament -M maps/valid.map -P Aggressive,Cheater -G 9 -D 10
+loadmap maps/valid.map
+tournament -M maps/valid.map -P Aggressive,Cheater -G 1 -D 10

@@ -1,0 +1,11 @@
+; This declares 1->2 but not 2->1; must reject.
+[files]
+pic unnecessary.png
+[continents]
+North 5 red
+[countries]
+1 A 1 10 10
+2 B 1 20 20
+[borders]
+1 2
+2
