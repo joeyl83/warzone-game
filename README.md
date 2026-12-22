@@ -21,10 +21,9 @@ A turn-based strategy game written in C++, built by a team of five for COMP 345 
 Requirements: a C++ compiler such as g++, Clang or MSVC.
 
 ```bash
-git clone [repository-url]
-cd [repository-folder]
-[build command]
-[run command]
+git clone https://github.com/joeyl83/warzone-game
+g++ -std=c++17 A3TournamentDriver.cpp GameEngine.cpp CommandProcessing.cpp Map.cpp Player.cpp PlayerStrategies.cpp Orders.cpp Cards.cpp LoggingObserver.cpp -o A3TournamentDriver
+./A3TournamentDriver
 ```
 
 ## Project structure
